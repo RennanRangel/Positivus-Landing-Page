@@ -31,17 +31,39 @@ src/
 
 ## Como executar
 
+Clone o repositório:
+
+```bash
+git clone https://github.com/RennanRangel/Positivus-Landing-Page.git
+```
+
+<br>
+
+Entre na pasta do projeto:
+
+```bash
+cd Positivus-Landing-Page
+```
+
+<br>
+
 Instale as dependências:
 
 ```bash
 npm install
 ```
 
+<br>
+
 Inicie o servidor de desenvolvimento:
 
 ```bash
 npm run dev
 ```
+
+<br>
+
+Abra no navegador o endereço exibido no terminal, geralmente `http://localhost:5173`.
 
 ## Comandos úteis
 
